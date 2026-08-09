@@ -104,24 +104,3 @@ Genres analyzed: 19 | Source files: genre_titles, master_titles, sort_titles
 | Missing genre in master | Filled with 'Unknown' | `fillna()` |
 | Inconsistent type casing | Fixed | `.str.title()` |
 
-**Note:** `imdb_rating` intentionally retains NaN where no rating exists — these are real unlisted titles, not data errors. Dropping them would silently reduce catalog coverage.
-
----
-
-## 8. Resume-Ready Bullet Points
-
-> "Cleaned and analyzed a 24,000+ row Netflix titles dataset across 3 related files using Python (pandas); engineered derived columns (rating tiers, decade buckets, jw_rating_pct) and built PostgreSQL views for genre, year-over-year, and title ranking analysis."
-
-> "Built a 4-page Power BI dashboard visualizing Netflix content quality by genre, Movies vs Shows performance, content growth trends, and top title leaderboards using DAX time-intelligence measures."
-
-> "Identified that Netflix shows outperform movies by 0.72 IMDB rating points on average, and that Comedy dominates by volume but Documentary/Drama lead on quality — findings with direct content strategy implications."
-
----
-
-## 9. Possible Project Extensions
-
-- Predict IMDB rating from genre, type, and year using a linear regression model (scikit-learn)
-- Sentiment analysis on the `description` column using NLP (NLTK / spaCy)
-- Build a content recommender using genre + rating similarity
-- Scrape current Netflix catalog and compare against this historical snapshot to track catalog changes
-- Cluster titles by genre combination to find niche content categories underserved by the catalog
